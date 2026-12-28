@@ -34,6 +34,7 @@ void init_display() {
 
 void kill_display() {
 	display.hibernate(); // Graceful shutdown
+	display.end(); // Stops SPI
 	digitalWrite(EPD_PWR, LOW); // Kill power
 	EPD_ON = 0;
 }
